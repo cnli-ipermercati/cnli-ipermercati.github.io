@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cnli-ipermercati.github.io/sitemap.xml
