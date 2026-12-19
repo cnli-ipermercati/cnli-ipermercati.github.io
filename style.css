@@ -67,3 +67,6 @@ nav{grid-area:menu;margin:0;border-top:1px solid rgba(255,255,255,.35);gap:0 22p
 nav a{padding:12px 2px 10px;font-size:1.02rem}
 @media (min-width:860px){header{position:sticky;top:0}.bar>img{height:104px}}
 @media (max-width:520px){.bar>img{height:72px}.bar{gap:6px 14px}nav{gap:0 14px}nav a{padding:10px 1px 8px;font-size:.98rem}}
+/* menu grande su schermi larghi */
+@media (min-width:860px){nav{justify-content:space-between;gap:0 12px}nav a{font-size:1.3rem;padding:14px 4px 12px;font-weight:700}}
+@media (min-width:1200px){nav a{font-size:1.45rem}}
