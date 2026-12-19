@@ -70,3 +70,8 @@ nav a{padding:12px 2px 10px;font-size:1.02rem}
 /* menu grande su schermi larghi */
 @media (min-width:860px){nav{justify-content:space-between;gap:0 12px}nav a{font-size:1.3rem;padding:14px 4px 12px;font-weight:700}}
 @media (min-width:1200px){nav a{font-size:1.45rem}}
+
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin:18px 0 26px}
+.vr{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 10px rgba(42,42,31,.15)}
+.vr video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
+.vr figcaption{padding:10px 14px;font-weight:700;color:var(--verde);border-top:4px solid var(--grano)}
