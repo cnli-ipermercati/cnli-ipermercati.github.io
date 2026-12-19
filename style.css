@@ -75,3 +75,5 @@ nav a{padding:12px 2px 10px;font-size:1.02rem}
 .vr{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 10px rgba(42,42,31,.15)}
 .vr video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
 .vr figcaption{padding:10px 14px;font-weight:700;color:var(--verde);border-top:4px solid var(--grano)}
+
+.vdue{grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center}
