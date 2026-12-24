@@ -32,7 +32,7 @@
   if(!leggi()) parti().catch(function(){
     riquadro=document.createElement('div'); riquadro.className='natale-scelta';
     riquadro.setAttribute('role','dialog'); riquadro.setAttribute('aria-label','Musica di Natale');
-    riquadro.innerHTML='<p>\uD83C\uDF84 <b>Buon Natale!</b> Vuoi la musica?</p><button type="button" class="si">\u266A Sì, avvia</button><button type="button" class="no">No, grazie</button>';
+    riquadro.innerHTML='<p><b>Buon Natale!</b> Vuoi la musica?</p><button type="button" class="si">\u266A Sì, avvia</button><button type="button" class="no">No, grazie</button>';
     document.body.appendChild(riquadro);
     riquadro.querySelector('.si').addEventListener('click',function(){ parti().catch(function(){}); togli(); });
     riquadro.querySelector('.no').addEventListener('click',function(){ scrivi(); togli(); });
