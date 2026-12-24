@@ -92,3 +92,4 @@ nav a{padding:12px 2px 10px;font-size:1.02rem}
 .chiaro h2 em{display:block;color:var(--verde);font-style:normal;margin-top:6px}
 .chiaro p{font-size:1.15rem}
 @media (max-width:700px){.chiaro-in{grid-template-columns:1fr}.chiaro .vr{max-width:300px;margin:auto}}
+.tutorial-home{max-width:1040px;margin:auto;padding:28px 16px 0}
