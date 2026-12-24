@@ -45,7 +45,7 @@
   }
   var testa=document.querySelector('header');
   if(testa){ var au=document.createElement('p'); au.className='natale-auguri'; au.innerHTML='<span>Buon Natale</span><canvas aria-hidden="true"></canvas>'; testa.after(au); cometa(au); }
-  var audio=new Audio('natale-musica.m4a'); audio.preload='auto'; audio.volume=.7;
+  var audio=new Audio('natale-musica.m4a?v=2'); audio.preload='auto'; audio.volume=.7;
   function leggi(){ try{ return sessionStorage.getItem('nataleSentita'); }catch(e){ return null; } }
   function scrivi(){ try{ sessionStorage.setItem('nataleSentita','1'); }catch(e){} }
   var b=document.createElement('button'); b.type='button'; b.className='natale-musica';
