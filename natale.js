@@ -5,6 +5,8 @@
     document.querySelectorAll('link[href^="natale.css"],.addobbi').forEach(function(x){ x.remove(); });
     return;
   }
+  var testa=document.querySelector('header');
+  if(testa){ var au=document.createElement('p'); au.className='natale-auguri'; au.textContent='Buon Natale'; testa.after(au); }
   var audio=new Audio('natale-musica.m4a'); audio.preload='auto'; audio.volume=.7;
   function leggi(){ try{ return sessionStorage.getItem('nataleSentita'); }catch(e){ return null; } }
   function scrivi(){ try{ sessionStorage.setItem('nataleSentita','1'); }catch(e){} }
