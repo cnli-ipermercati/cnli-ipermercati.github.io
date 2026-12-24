@@ -68,8 +68,9 @@ footer{background-image:url(media/natale_ghirlanda.webp),linear-gradient(180deg,
 .hero::after{content:"";position:absolute;top:6px;left:100%;width:clamp(290px,36vw,470px);aspect-ratio:1100/330;background:url(media/natale_slitta.webp) center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 0 10px rgba(255,235,170,.75));animation:slitta 16s linear infinite}
 @keyframes slitta{0%{left:100%;transform:translateY(16px) rotate(4deg)}30%{transform:translateY(-4px) rotate(1deg)}55%{transform:translateY(12px) rotate(3deg)}80%{left:-660px;transform:translateY(-6px) rotate(5deg)}100%{left:-660px}}
 @media (prefers-reduced-motion:reduce){.hero::after{animation:none!important;left:auto;right:10px}}
-/* auguri */
-.natale-auguri{margin:0;text-align:center;padding:64px 16px 14px;font:700 clamp(2.8rem,9vw,5.5rem)/1.15 "Snell Roundhand","Great Vibes","Segoe Script","Dancing Script",Georgia,cursive;font-style:italic;background:linear-gradient(180deg,#8d0f1c,#5e0a14);border-bottom:4px solid #e9b949}
-.natale-auguri{color:#ffdf8a;text-shadow:0 2px 0 #8a5a12,0 0 18px rgba(255,214,120,.75);animation:auguri 2.4s ease-in-out infinite alternate}
-@keyframes auguri{to{text-shadow:0 2px 0 #8a5a12,0 0 30px rgba(255,236,170,1)}}
-@media (prefers-reduced-motion:reduce){.natale-auguri{animation:none}}
+/* auguri: scritta d'oro che riflette, con la stella cometa sopra */
+.natale-auguri{position:relative;margin:0;text-align:center;padding:64px 16px 14px;overflow:hidden;font:italic 700 clamp(2.8rem,9vw,5.5rem)/1.15 "Snell Roundhand","Great Vibes","Segoe Script","Dancing Script",Georgia,cursive;background:linear-gradient(180deg,#8d0f1c,#5e0a14);border-bottom:4px solid #e9b949}
+.natale-auguri span{display:inline-block;padding:0 .18em;white-space:nowrap;color:transparent;background:linear-gradient(100deg,#d9a441 0%,#ffe9a8 22%,#fffdf0 32%,#f2c45a 44%,#d9a441 55%,#ffeeb4 78%,#d9a441 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 1px rgba(60,20,0,.7)) drop-shadow(0 0 14px rgba(255,205,100,.65));animation:riflesso 4.5s linear infinite}
+.natale-auguri canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@keyframes riflesso{to{background-position:-250% 0}}
+@media (prefers-reduced-motion:reduce){.natale-auguri span{animation:none}}
